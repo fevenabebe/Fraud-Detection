@@ -1,0 +1,63 @@
+# ==========================
+# Data files
+# ==========================
+
+# Ignore raw and processed datasets
+data
+
+# Ignore large CSV files anywhere
+*.csv
+
+
+# ==========================
+# Jupyter Notebook
+# ==========================
+
+.ipynb_checkpoints/
+
+
+# ==========================
+# Python
+# ==========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+
+# ==========================
+# Models and artifacts
+# ==========================
+
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+
+# ==========================
+# IDE
+# ==========================
+
+.vscode/
+
+
+# ==========================
+# OS files
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+
+# ==========================
+# Logs
+# ==========================
+
+*.log
